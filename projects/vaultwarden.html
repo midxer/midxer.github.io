@@ -1,1 +1,340 @@
-projects/vaultwarden.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vaultwarden Password Manager | Vladyslav Kurylenko</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #93c5fd;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header {
+            background: #111c2e;
+            border-bottom: 1px solid #29364a;
+            padding: 18px 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .back-link {
+            font-size: 14px;
+        }
+
+        .hero {
+            padding: 75px 0 55px;
+        }
+
+        .label {
+            color: #60a5fa;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            color: white;
+            font-size: clamp(32px, 5vw, 48px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            color: #aab7ca;
+            max-width: 750px;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 45px 0;
+            border-top: 1px solid #29364a;
+        }
+
+        h2 {
+            color: white;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: #93c5fd;
+            margin-bottom: 10px;
+        }
+
+        .content {
+            color: #aab7ca;
+            max-width: 800px;
+        }
+
+        .card {
+            background: #172337;
+            border: 1px solid #293b55;
+            border-radius: 9px;
+            padding: 24px;
+            margin-bottom: 18px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill {
+            background: #1e2b40;
+            border: 1px solid #34445d;
+            padding: 6px 12px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .project-gallery {
+            margin-top: 35px;
+        }
+
+        .project-gallery > p {
+            color: #aab7ca;
+            margin-bottom: 20px;
+        }
+
+        .project-gallery figure {
+            background: #172337;
+            border: 1px solid #293b55;
+            border-radius: 9px;
+            padding: 18px;
+            margin-top: 25px;
+        }
+
+        .project-gallery img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        .project-gallery figcaption {
+            color: #aab7ca;
+            font-size: 14px;
+            margin-top: 12px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 20px;
+            background: #2563eb;
+            color: white;
+            border-radius: 6px;
+        }
+
+        .button:hover {
+            background: #1d4ed8;
+            color: white;
+        }
+
+        footer {
+            background: #111c2e;
+            border-top: 1px solid #29364a;
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+
+            .hero {
+                padding: 50px 0 40px;
+            }
+
+            .project-gallery figure {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">VK. | IT Portfolio</div>
+
+                <a class="back-link" href="../index.html">
+                    ← Back to Portfolio
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="hero">
+            <div class="container">
+                <div class="label">
+                    Project / Self-Hosted Security
+                </div>
+
+                <h1>Self-Hosted Password Manager (Vaultwarden)</h1>
+
+                <p>
+                    Deploying a private, Bitwarden-compatible password vault using Docker Compose
+                    and Tailscale Serve for encrypted cross-device access without exposing ports
+                    to the public internet.
+                </p>
+
+                <div class="skills">
+                    <span class="skill">Docker</span>
+                    <span class="skill">Docker Compose</span>
+                    <span class="skill">Vaultwarden</span>
+                    <span class="skill">Tailscale Serve</span>
+                    <span class="skill">HTTPS / TLS</span>
+                    <span class="skill">Windows 11 / Linux</span>
+                </div>
+            </div>
+        </div>
+
+        <section>
+            <div class="container">
+                <h2>01. Project Overview</h2>
+
+                <div class="content">
+                    <p>
+                        This project replaced browser-saved passwords and offline notes with a centralized,
+                        self-hosted password management server. Running alongside Nextcloud on my HP ProBook
+                        home server, Vaultwarden keeps sensitive credentials under personal control while
+                        syncing securely across Windows, Linux, and mobile devices.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>02. Architecture &amp; Infrastructure</h2>
+
+                <div class="card">
+                    <h3>Containerized Multi-Service Host</h3>
+                    <p class="content">
+                        Configured Vaultwarden as an isolated service inside an existing Docker Compose stack
+                        alongside Nextcloud, Immich, and Open WebUI. Mapped local port 8081 to 127.0.0.1 to
+                        prevent conflicts with other web services and attached persistent volume storage for
+                        regular vault backups.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Zero-Trust HTTPS Connectivity</h3>
+                    <p class="content">
+                        Used Tailscale Serve and MagicDNS to provision valid TLS/HTTPS certificates over a
+                        private tailnet. This allows Bitwarden desktop and mobile clients to authenticate
+                        over encrypted HTTPS without opening router ports or exposing the server publicly.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2>03. Deployment &amp; Troubleshooting</h2>
+
+                <div class="content">
+                    <p>
+                        Validated the updated YAML configuration with <code>docker-compose config</code> before
+                        deploying the container. Resolved initial HTTPS certificate and URL routing issues
+                        between Bitwarden clients and Tailscale by configuring <code>tailscale serve</code> to
+                        proxy encrypted traffic directly to the localhost container port.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-gallery">
+            <div class="container">
+                <h2>04. Project Documentation</h2>
+
+                <p>
+                    Container stack status and client connectivity evidence from the Vaultwarden deployment.
+                </p>
+
+                <figure>
+                    <img
+                        src="../images/vaultwarden/dockerdesktop-containers.jpg"
+                        alt="Docker Desktop showing Vaultwarden running alongside Nextcloud, Immich, and Open WebUI">
+
+                    <figcaption>
+                        Docker Desktop — Vaultwarden container running alongside Nextcloud and other self-hosted services.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../images/vaultwarden/bitwarden.png"
+                        alt="Bitwarden desktop client connected to self-hosted Vaultwarden server"
+                        style="max-width: 380px; margin: 0 auto;">
+
+                    <figcaption>
+                        Bitwarden Desktop Client — authenticated over Tailscale HTTPS to the self-hosted Vaultwarden vault.
+                    </figcaption>
+                </figure>
+
+                <a class="button" href="../index.html">← Back to Portfolio</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        Vladyslav Kurylenko · IT Portfolio · 2026
+    </footer>
+
+</body>
+</html>
+
